@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T15:04:26.075Z",
+  "updatedAt": "2026-12-12T15:13:01.844Z",
   "members": 10,
   "vips": 4,
   "scheduleFresh": true,
@@ -11,7 +11,7 @@
     "title": "GTA V"
   },
   "live": {
-    "Kick": false,
+    "Kick": true,
     "YouTube": false
   },
   "video": {
