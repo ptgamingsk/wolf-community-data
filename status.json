@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T22:54:11.531Z",
+  "updatedAt": "2026-12-12T23:04:13.045Z",
   "members": 10,
   "vips": 5,
   "scheduleFresh": true,
   "next": {
     "day": 1,
-    "offset": 2,
+    "offset": 1,
     "start": "17:55",
     "title": "GTA VI – príbeh"
   },
