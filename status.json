@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12T14:28:33.013Z",
+  "members": 10,
+  "vips": 3,
+  "scheduleFresh": true,
+  "next": {
+    "day": 6,
+    "offset": 0,
+    "start": "17:55",
+    "title": "GTA V"
+  },
+  "live": {
+    "Kick": false,
+    "YouTube": false
+  },
+  "video": {
+    "id": "1ZZOdEw2-aw",
+    "title": "Takto vyzerajú Vianoce v MAFII! 😂🎄 #shorts"
+  }
+}
