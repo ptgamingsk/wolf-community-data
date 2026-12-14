@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T17:02:49.593Z",
+  "updatedAt": "2026-12-14T17:12:51.255Z",
   "members": 10,
   "vips": 3,
   "scheduleFresh": true,
@@ -11,7 +11,7 @@
     "title": "Fortnite"
   },
   "live": {
-    "Kick": true,
+    "Kick": false,
     "YouTube": false
   },
   "video": {
