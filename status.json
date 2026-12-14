@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T17:14:34.745Z",
+  "updatedAt": "2026-12-14T17:14:54.153Z",
   "members": 10,
   "vips": 3,
   "scheduleFresh": true,
@@ -15,15 +15,12 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-14T17:12:58.000Z",
-    "YouTube": null
+    "Kick": "2026-12-14T17:14:53.900Z",
+    "YouTube": "2026-12-14T17:14:53.796Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
     "2026-12-14"
   ],
-  "video": {
-    "id": "U_5kL8uY5tM",
-    "title": "MAFIA 🚨 Tommy musí utiecť! V uliciach Lost Heaven ide o život! #shorts"
-  }
+  "video": null
 }
