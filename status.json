@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:12:43.116Z",
+  "updatedAt": "2026-12-14T20:13:02.730Z",
   "members": 11,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 2,
@@ -38,5 +38,8 @@
     "active": null,
     "history": []
   },
-  "video": null
+  "video": {
+    "id": "U_5kL8uY5tM",
+    "title": "MAFIA 🚨 Tommy musí utiecť! V uliciach Lost Heaven ide o život! #shorts"
+  }
 }
