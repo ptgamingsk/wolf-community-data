@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T16:52:48.161Z",
+  "updatedAt": "2026-12-14T17:02:49.593Z",
   "members": 10,
   "vips": 3,
   "scheduleFresh": true,
   "next": {
-    "day": 1,
-    "offset": 0,
+    "day": 2,
+    "offset": 1,
     "start": "17:55",
-    "title": "GTA VI – príbeh"
+    "title": "Fortnite"
   },
   "live": {
-    "Kick": false,
+    "Kick": true,
     "YouTube": false
   },
   "video": {
