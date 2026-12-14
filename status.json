@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T06:45:23.369Z",
+  "updatedAt": "2026-12-14T06:55:24.672Z",
   "members": 10,
   "vips": 3,
   "scheduleFresh": true,
@@ -12,7 +12,7 @@
   },
   "live": {
     "Kick": false,
-    "YouTube": false
+    "YouTube": null
   },
   "video": {
     "id": "CVx5OI-G1cY",
