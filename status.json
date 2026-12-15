@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T14:02:35.685Z",
+  "updatedAt": "2026-12-15T14:04:37.309Z",
   "members": 10,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-15T14:01:14.248Z",
+    "Kick": "2026-12-15T14:04:15.020Z",
     "YouTube": "2026-12-15T13:46:20.593Z"
   },
   "kickActiveStreamDate": null,
@@ -33,13 +33,13 @@
     "updatedAt": "2026-12-15T14:01:57.204Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-15T14:01:14.248Z",
+    "checkedAt": "2026-12-15T14:04:15.020Z",
     "isLive": false,
     "active": null,
     "history": []
   },
   "video": {
-    "id": "U_5kL8uY5tM",
-    "title": "MAFIA 🚨 Tommy musí utiecť! V uliciach Lost Heaven ide o život! #shorts"
+    "id": "hzVFinHTLWc",
+    "title": "MAFIA ❄️ Vianoce v Lost Heaven #03 | Molotov Party"
   }
 }
