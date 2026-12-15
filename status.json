@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T16:54:58.696Z",
+  "updatedAt": "2026-12-15T16:57:00.305Z",
   "members": 10,
   "vips": 4,
   "scheduleFresh": true,
   "next": {
-    "day": 2,
-    "offset": 0,
+    "day": 4,
+    "offset": 2,
     "start": "17:55",
-    "title": "Fortnite"
+    "title": "GTA VI – príbeh"
   },
   "live": {
     "Kick": false,
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-15T16:54:30.916Z",
+    "Kick": "2026-12-15T16:56:01.327Z",
     "YouTube": "2026-12-15T16:46:22.492Z"
   },
   "kickActiveStreamDate": null,
@@ -26,14 +26,14 @@
     "subscribers": 17,
     "views": 13501,
     "videos": 46,
-    "updatedAt": "2026-12-15T16:51:37.294Z"
+    "updatedAt": "2026-12-15T16:56:37.404Z"
   },
   "kickStats": {
     "followers": 23,
     "updatedAt": "2026-12-15T16:52:06.254Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-15T16:54:30.916Z",
+    "checkedAt": "2026-12-15T16:56:01.327Z",
     "isLive": false,
     "active": null,
     "history": []
