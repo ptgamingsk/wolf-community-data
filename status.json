@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:30:54.996Z",
+  "updatedAt": "2026-12-17T14:32:56.587Z",
   "members": 10,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-17T14:30:17.416Z",
+    "Kick": "2026-12-17T14:31:47.838Z",
     "YouTube": "2026-12-17T14:26:49.218Z"
   },
   "kickActiveStreamDate": "2026-12-17",
@@ -26,24 +26,24 @@
     "subscribers": 18,
     "views": 16859,
     "videos": 50,
-    "updatedAt": "2026-12-17T14:27:41.857Z"
+    "updatedAt": "2026-12-17T14:32:42.087Z"
   },
   "kickStats": {
     "followers": 23,
     "updatedAt": "2026-12-17T14:29:21.150Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-17T14:30:17.416Z",
+    "checkedAt": "2026-12-17T14:31:47.838Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2026-12-17T14:07:53.000Z",
       "startedAt": "2026-12-17T14:07:53.000Z",
-      "lastLiveAt": "2026-12-17T14:30:17.416Z",
+      "lastLiveAt": "2026-12-17T14:31:47.838Z",
       "title": "🔴 ETS 2 🎄 Vianočná jazda naprieč Európou | CHRISTMAS WOLF EDITION 🐺",
       "category": "Euro Truck Simulator 2",
       "viewers": 3,
       "peakViewers": 4,
-      "durationSeconds": 1344
+      "durationSeconds": 1434
     },
     "history": []
   },
