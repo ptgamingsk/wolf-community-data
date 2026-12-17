@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:08:37.293Z",
+  "updatedAt": "2026-12-17T14:09:08.092Z",
   "members": 10,
   "vips": 4,
   "scheduleFresh": true,
@@ -11,14 +11,14 @@
     "title": "GTA VI – príbeh"
   },
   "live": {
-    "Kick": false,
+    "Kick": true,
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-17T14:07:37.468Z",
+    "Kick": "2026-12-17T14:09:07.851Z",
     "YouTube": "2026-12-17T14:06:49.079Z"
   },
-  "kickActiveStreamDate": null,
+  "kickActiveStreamDate": "2026-12-17",
   "completedStreamDates": [
     "2026-12-14"
   ],
@@ -33,9 +33,18 @@
     "updatedAt": "2026-12-17T14:04:19.906Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-17T14:07:37.468Z",
-    "isLive": false,
-    "active": null,
+    "checkedAt": "2026-12-17T14:09:07.851Z",
+    "isLive": true,
+    "active": {
+      "id": "kick:21338083:2026-12-17T14:07:53.000Z",
+      "startedAt": "2026-12-17T14:07:53.000Z",
+      "lastLiveAt": "2026-12-17T14:09:07.851Z",
+      "title": "🔴 ETS 2 🎄 Vianočná jazda naprieč Európou | CHRISTMAS WOLF EDITION 🐺",
+      "category": "Euro Truck Simulator 2",
+      "viewers": 0,
+      "peakViewers": 0,
+      "durationSeconds": 74
+    },
     "history": []
   },
   "video": {
