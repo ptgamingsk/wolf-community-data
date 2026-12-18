@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T04:27:57.833Z",
+  "updatedAt": "2026-12-18T04:29:59.416Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-18T04:27:55.110Z",
+    "Kick": "2026-12-18T04:29:25.500Z",
     "YouTube": "2026-12-18T04:26:56.645Z"
   },
   "kickActiveStreamDate": null,
@@ -27,14 +27,14 @@
     "subscribers": 18,
     "views": 17059,
     "videos": 50,
-    "updatedAt": "2026-12-18T04:22:59.092Z"
+    "updatedAt": "2026-12-18T04:27:59.169Z"
   },
   "kickStats": {
     "followers": 23,
     "updatedAt": "2026-12-18T04:25:06.177Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-18T04:27:55.110Z",
+    "checkedAt": "2026-12-18T04:29:25.500Z",
     "isLive": false,
     "active": null,
     "history": [
