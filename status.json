@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:48:08.558Z",
+  "updatedAt": "2026-12-19T17:49:17.315Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-19T17:46:44.125Z",
-    "YouTube": "2026-12-19T17:37:37.075Z"
+    "Kick": "2026-12-19T17:49:16.836Z",
+    "YouTube": "2026-12-19T17:49:15.481Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -27,14 +27,14 @@
     "subscribers": 24,
     "views": 17207,
     "videos": 54,
-    "updatedAt": "2026-12-19T17:47:37.392Z"
+    "updatedAt": "2026-12-19T17:49:15.341Z"
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-19T17:47:38.236Z"
+    "updatedAt": "2026-12-19T17:49:15.658Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-19T17:46:44.125Z",
+    "checkedAt": "2026-12-19T17:49:16.836Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -51,8 +51,5 @@
       }
     ]
   },
-  "video": {
-    "id": "0l27Xxw5eyg",
-    "title": "ROBLOX 🎄 Budujeme vlastné vianočné impérium! | Christmas Tycoon #01"
-  }
+  "video": null
 }
