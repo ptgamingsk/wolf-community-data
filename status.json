@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T12:26:28.564Z",
+  "updatedAt": "2026-12-19T12:28:29.866Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-19T12:25:45.543Z",
-    "YouTube": "2026-12-19T12:07:12.818Z"
+    "Kick": "2026-12-19T12:27:15.914Z",
+    "YouTube": "2026-12-19T12:27:12.965Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -31,10 +31,10 @@
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-19T12:21:45.509Z"
+    "updatedAt": "2026-12-19T12:26:45.750Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-19T12:25:45.543Z",
+    "checkedAt": "2026-12-19T12:27:15.914Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -52,7 +52,7 @@
     ]
   },
   "video": {
-    "id": "Y-7A73knl-A",
-    "title": "Takto sa zarába na Vianoce! 💰🎅 | ROBLOX #shorts"
+    "id": "0l27Xxw5eyg",
+    "title": "ROBLOX 🎄 Budujeme vlastné vianočné impérium! | Christmas Tycoon #01"
   }
 }
