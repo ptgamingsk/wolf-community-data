@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T13:11:02.262Z",
+  "updatedAt": "2026-12-20T13:12:57.790Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-20T13:10:11.832Z",
-    "YouTube": "2026-12-20T13:08:40.184Z"
+    "Kick": "2026-12-20T13:12:57.377Z",
+    "YouTube": "2026-12-20T13:12:56.530Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -27,14 +27,14 @@
     "subscribers": 23,
     "views": 19297,
     "videos": 59,
-    "updatedAt": "2026-12-20T13:08:39.937Z"
+    "updatedAt": "2026-12-20T13:12:56.273Z"
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-20T13:08:40.180Z"
+    "updatedAt": "2026-12-20T13:12:56.397Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-20T13:10:11.832Z",
+    "checkedAt": "2026-12-20T13:12:57.377Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -51,8 +51,5 @@
       }
     ]
   },
-  "video": {
-    "id": "Eq0RE1KXzs8",
-    "title": "Kam nás zavedie vianočný vlak? 🚂🎅 | ROBLOX #shorts"
-  }
+  "video": null
 }
