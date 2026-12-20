@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T14:36:46.685Z",
+  "updatedAt": "2026-12-20T14:38:49.067Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-20T14:36:14.222Z",
+    "Kick": "2026-12-20T14:37:45.172Z",
     "YouTube": "2026-12-20T14:32:59.379Z"
   },
   "kickActiveStreamDate": "2026-12-20",
@@ -27,24 +27,24 @@
     "subscribers": 23,
     "views": 19297,
     "videos": 59,
-    "updatedAt": "2026-12-20T14:32:59.709Z"
+    "updatedAt": "2026-12-20T14:37:59.908Z"
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-20T14:33:06.015Z"
+    "updatedAt": "2026-12-20T14:38:06.557Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-20T14:36:14.222Z",
+    "checkedAt": "2026-12-20T14:37:45.172Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2026-12-20T14:12:19.000Z",
       "startedAt": "2026-12-20T14:12:19.000Z",
-      "lastLiveAt": "2026-12-20T14:36:14.222Z",
+      "lastLiveAt": "2026-12-20T14:37:45.172Z",
       "title": "🔴 ROBLOX LIVE 🎄 | Vianočné dobrodružstvo plné zábavy | SK/CZ",
       "category": "Fortnite",
-      "viewers": 5,
+      "viewers": 4,
       "peakViewers": 6,
-      "durationSeconds": 1435
+      "durationSeconds": 1526
     },
     "history": [
       {
