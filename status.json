@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T13:08:41.911Z",
+  "updatedAt": "2026-12-20T13:09:00.161Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 1,
@@ -51,5 +51,8 @@
       }
     ]
   },
-  "video": null
+  "video": {
+    "id": "Eq0RE1KXzs8",
+    "title": "Kam nás zavedie vianočný vlak? 🚂🎅 | ROBLOX #shorts"
+  }
 }
