@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T16:02:19.976Z",
+  "updatedAt": "2026-12-20T16:04:22.193Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-20T16:00:59.596Z",
+    "Kick": "2026-12-20T16:04:00.764Z",
     "YouTube": "2026-12-20T15:53:00.640Z"
   },
   "kickActiveStreamDate": null,
@@ -27,15 +27,15 @@
   "youtubeStats": {
     "subscribers": 23,
     "views": 19707,
-    "videos": 59,
-    "updatedAt": "2026-12-20T15:58:02.996Z"
+    "videos": 61,
+    "updatedAt": "2026-12-20T16:03:03.201Z"
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-20T15:58:16.263Z"
+    "updatedAt": "2026-12-20T16:03:16.906Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-20T16:00:59.596Z",
+    "checkedAt": "2026-12-20T16:04:00.764Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -64,7 +64,7 @@
     ]
   },
   "video": {
-    "id": "Eq0RE1KXzs8",
-    "title": "Kam nás zavedie vianočný vlak? 🚂🎅 | ROBLOX #shorts"
+    "id": "U926iHa82Lw",
+    "title": "LEFT 4 DEAD 2 🎄 Najdesivejšie Vianoce plné zombíkov! 🧟 #shorts"
   }
 }
