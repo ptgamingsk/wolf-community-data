@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:46:40.107Z",
+  "updatedAt": "2026-12-20T07:47:31.029Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-20T07:45:34.841Z",
-    "YouTube": "2026-12-20T07:43:30.718Z"
+    "Kick": "2026-12-20T07:47:30.629Z",
+    "YouTube": "2026-12-20T07:47:29.767Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -27,14 +27,14 @@
     "subscribers": 22,
     "views": 19297,
     "videos": 56,
-    "updatedAt": "2026-12-20T07:43:50.164Z"
+    "updatedAt": "2026-12-20T07:47:29.631Z"
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-20T07:44:42.018Z"
+    "updatedAt": "2026-12-20T07:47:29.884Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-20T07:45:34.841Z",
+    "checkedAt": "2026-12-20T07:47:30.629Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -51,8 +51,5 @@
       }
     ]
   },
-  "video": {
-    "id": "6GVTlqjZmwk",
-    "title": "LEFT 4 DEAD 2 🎄 Keď Vianoce ovládnu zombie | Vianočný špeciál 2026"
-  }
+  "video": null
 }
