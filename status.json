@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:47:31.029Z",
+  "updatedAt": "2026-12-20T07:47:50.145Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 1,
@@ -51,5 +51,8 @@
       }
     ]
   },
-  "video": null
+  "video": {
+    "id": "6GVTlqjZmwk",
+    "title": "LEFT 4 DEAD 2 🎄 Keď Vianoce ovládnu zombie | Vianočný špeciál 2026"
+  }
 }
