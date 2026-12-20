@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T13:03:56.295Z",
+  "updatedAt": "2026-12-20T13:05:58.992Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-20T13:03:07.222Z",
+    "Kick": "2026-12-20T13:04:37.591Z",
     "YouTube": "2026-12-20T12:47:34.187Z"
   },
   "kickActiveStreamDate": null,
@@ -34,7 +34,7 @@
     "updatedAt": "2026-12-20T13:03:06.772Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-20T13:03:07.222Z",
+    "checkedAt": "2026-12-20T13:04:37.591Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -52,7 +52,7 @@
     ]
   },
   "video": {
-    "id": "6GVTlqjZmwk",
-    "title": "LEFT 4 DEAD 2 🎄 Keď Vianoce ovládnu zombie | Vianočný špeciál 2026"
+    "id": "Eq0RE1KXzs8",
+    "title": "Kam nás zavedie vianočný vlak? 🚂🎅 | ROBLOX #shorts"
   }
 }
