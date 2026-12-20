@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T14:12:20.467Z",
+  "updatedAt": "2026-12-20T14:13:30.672Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -11,14 +11,14 @@
     "title": "GTA VI – príbeh"
   },
   "live": {
-    "Kick": false,
-    "YouTube": false
+    "Kick": true,
+    "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-20T14:11:59.244Z",
-    "YouTube": "2026-12-20T13:52:57.050Z"
+    "Kick": "2026-12-20T14:13:30.122Z",
+    "YouTube": "2026-12-20T14:12:57.414Z"
   },
-  "kickActiveStreamDate": null,
+  "kickActiveStreamDate": "2026-12-20",
   "completedStreamDates": [
     "2026-12-14",
     "2026-12-17"
@@ -27,16 +27,25 @@
     "subscribers": 23,
     "views": 19297,
     "videos": 59,
-    "updatedAt": "2026-12-20T14:07:58.695Z"
+    "updatedAt": "2026-12-20T14:12:58.786Z"
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-20T14:08:03.344Z"
+    "updatedAt": "2026-12-20T14:13:03.845Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-20T14:11:59.244Z",
-    "isLive": false,
-    "active": null,
+    "checkedAt": "2026-12-20T14:13:30.122Z",
+    "isLive": true,
+    "active": {
+      "id": "kick:21338083:2026-12-20T14:12:19.000Z",
+      "startedAt": "2026-12-20T14:12:19.000Z",
+      "lastLiveAt": "2026-12-20T14:13:30.122Z",
+      "title": "🔴 ROBLOX LIVE 🎄 | Vianočné dobrodružstvo plné zábavy | SK/CZ",
+      "category": "Fortnite",
+      "viewers": 0,
+      "peakViewers": 0,
+      "durationSeconds": 71
+    },
     "history": [
       {
         "id": "kick:21338083:2026-12-17T14:07:53.000Z",
