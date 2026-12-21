@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T15:05:19.823Z",
+  "updatedAt": "2026-12-21T15:05:39.378Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 1,
@@ -63,5 +63,8 @@
       }
     ]
   },
-  "video": null
+  "video": {
+    "id": "U926iHa82Lw",
+    "title": "LEFT 4 DEAD 2 🎄 Najdesivejšie Vianoce plné zombíkov! 🧟 #shorts"
+  }
 }
