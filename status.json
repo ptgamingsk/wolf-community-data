@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T18:19:18.904Z",
+  "updatedAt": "2026-12-21T18:19:37.850Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 2,
@@ -63,5 +63,8 @@
       }
     ]
   },
-  "video": null
+  "video": {
+    "id": "z6ahKTy8cw0",
+    "title": "LEFT 4 DEAD 2 🎄 Vianočná zombie apokalypsa – Boj o prežitie! 🧟 #shorts"
+  }
 }
