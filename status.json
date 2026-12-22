@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T09:15:50.949Z",
+  "updatedAt": "2026-12-22T09:16:54.653Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-22T09:14:26.005Z",
-    "YouTube": "2026-12-22T08:59:27.697Z"
+    "Kick": "2026-12-22T09:16:54.287Z",
+    "YouTube": "2026-12-22T09:16:53.322Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -28,14 +28,14 @@
     "subscribers": 23,
     "views": 21195,
     "videos": 62,
-    "updatedAt": "2026-12-22T09:14:46.872Z"
+    "updatedAt": "2026-12-22T09:16:53.160Z"
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-22T09:10:51.842Z"
+    "updatedAt": "2026-12-22T09:16:53.427Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-22T09:14:26.005Z",
+    "checkedAt": "2026-12-22T09:16:54.287Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -63,8 +63,5 @@
       }
     ]
   },
-  "video": {
-    "id": "z6ahKTy8cw0",
-    "title": "LEFT 4 DEAD 2 🎄 Vianočná zombie apokalypsa – Boj o prežitie! 🧟 #shorts"
-  }
+  "video": null
 }
