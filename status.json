@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:23:51.985Z",
+  "updatedAt": "2026-12-22T12:24:11.129Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 2,
@@ -63,5 +63,8 @@
       }
     ]
   },
-  "video": null
+  "video": {
+    "id": "UTquhabp6_I",
+    "title": "Keď cestujúci bojuje o poslednú šancu stihnúť autobus! 😂 | openOMSI #shorts"
+  }
 }
