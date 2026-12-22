@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T11:07:37.340Z",
+  "updatedAt": "2026-12-22T11:09:39.558Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-22T11:06:15.010Z",
+    "Kick": "2026-12-22T11:09:16.635Z",
     "YouTube": "2026-12-22T11:03:12.857Z"
   },
   "kickActiveStreamDate": null,
@@ -27,15 +27,15 @@
   "youtubeStats": {
     "subscribers": 23,
     "views": 21195,
-    "videos": 62,
-    "updatedAt": "2026-12-22T11:03:12.729Z"
+    "videos": 63,
+    "updatedAt": "2026-12-22T11:08:12.915Z"
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-22T11:03:13.040Z"
+    "updatedAt": "2026-12-22T11:08:13.546Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-22T11:06:15.010Z",
+    "checkedAt": "2026-12-22T11:09:16.635Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -64,7 +64,7 @@
     ]
   },
   "video": {
-    "id": "z6ahKTy8cw0",
-    "title": "LEFT 4 DEAD 2 🎄 Vianočná zombie apokalypsa – Boj o prežitie! 🧟 #shorts"
+    "id": "UTquhabp6_I",
+    "title": "Keď cestujúci bojuje o poslednú šancu stihnúť autobus! 😂 | openOMSI #shorts"
   }
 }
