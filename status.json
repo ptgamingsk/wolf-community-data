@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:04:09.678Z",
+  "updatedAt": "2026-12-22T12:08:46.308Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-22T12:02:43.145Z",
-    "YouTube": "2026-12-22T11:53:37.987Z"
+    "Kick": "2026-12-22T12:08:45.900Z",
+    "YouTube": "2026-12-22T12:08:44.430Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -28,14 +28,14 @@
     "subscribers": 23,
     "views": 21195,
     "videos": 63,
-    "updatedAt": "2026-12-22T12:03:37.506Z"
+    "updatedAt": "2026-12-22T12:08:44.297Z"
   },
   "kickStats": {
     "followers": 23,
-    "updatedAt": "2026-12-22T12:03:39.017Z"
+    "updatedAt": "2026-12-22T12:08:44.644Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-22T12:02:43.145Z",
+    "checkedAt": "2026-12-22T12:08:45.900Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -63,8 +63,5 @@
       }
     ]
   },
-  "video": {
-    "id": "UTquhabp6_I",
-    "title": "Keď cestujúci bojuje o poslednú šancu stihnúť autobus! 😂 | openOMSI #shorts"
-  }
+  "video": null
 }
