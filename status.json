@@ -1,16 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T22:20:19.046Z",
+  "updatedAt": "2026-12-22T22:22:21.124Z",
   "members": 9,
   "vips": 4,
-  "scheduleFresh": false,
-  "next": null,
+  "scheduleFresh": true,
+  "next": {
+    "day": 4,
+    "offset": 2,
+    "start": "17:55",
+    "title": "GTA VI – príbeh"
+  },
   "live": {
     "Kick": false,
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-22T22:20:12.472Z",
+    "Kick": "2026-12-22T22:21:43.339Z",
     "YouTube": "2026-12-22T22:04:00.720Z"
   },
   "kickActiveStreamDate": null,
@@ -31,7 +36,7 @@
     "updatedAt": "2026-12-22T22:20:00.373Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-22T22:20:12.472Z",
+    "checkedAt": "2026-12-22T22:21:43.339Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -70,5 +75,8 @@
       }
     ]
   },
-  "video": null
+  "video": {
+    "id": "UTquhabp6_I",
+    "title": "Keď cestujúci bojuje o poslednú šancu stihnúť autobus! 😂 | openOMSI #shorts"
+  }
 }
