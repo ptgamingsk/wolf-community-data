@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T16:45:12.846Z",
+  "updatedAt": "2026-12-22T16:47:15.073Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-22T16:44:06.275Z",
+    "Kick": "2026-12-22T16:47:07.958Z",
     "YouTube": "2026-12-22T16:43:56.581Z"
   },
   "kickActiveStreamDate": "2026-12-22",
@@ -35,17 +35,17 @@
     "updatedAt": "2026-12-22T16:44:20.348Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-22T16:44:06.275Z",
+    "checkedAt": "2026-12-22T16:47:07.958Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2026-12-22T15:57:02.000Z",
       "startedAt": "2026-12-22T15:57:02.000Z",
-      "lastLiveAt": "2026-12-22T16:44:06.275Z",
+      "lastLiveAt": "2026-12-22T16:47:07.958Z",
       "title": "🔴 FORTNITE LIVE 🎄 | Vianočné bitky a cesta za VICTORY ROYALE! ❄️ | SK/CZ",
       "category": "Fortnite",
       "viewers": 2,
       "peakViewers": 2,
-      "durationSeconds": 2824
+      "durationSeconds": 3005
     },
     "history": [
       {
