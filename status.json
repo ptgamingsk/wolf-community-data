@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T17:45:51.830Z",
+  "updatedAt": "2026-12-23T17:46:21.818Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -11,14 +11,14 @@
     "title": "GTA VI – príbeh"
   },
   "live": {
-    "Kick": false,
+    "Kick": true,
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-23T17:44:50.577Z",
+    "Kick": "2026-12-23T17:46:21.330Z",
     "YouTube": "2026-12-23T17:32:39.623Z"
   },
-  "kickActiveStreamDate": null,
+  "kickActiveStreamDate": "2026-12-23",
   "completedStreamDates": [
     "2026-12-14",
     "2026-12-17",
@@ -36,9 +36,18 @@
     "updatedAt": "2026-12-23T17:43:14.357Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-23T17:44:50.577Z",
-    "isLive": false,
-    "active": null,
+    "checkedAt": "2026-12-23T17:46:21.330Z",
+    "isLive": true,
+    "active": {
+      "id": "kick:21338083:2026-12-23T17:45:11.000Z",
+      "startedAt": "2026-12-23T17:45:11.000Z",
+      "lastLiveAt": "2026-12-23T17:46:21.330Z",
+      "title": "🎄 SIMT | Vianočné linky 2026 – Sviatočná jazda mestom 🚌 | SK/CZ LIVE",
+      "category": "Fortnite",
+      "viewers": 0,
+      "peakViewers": 0,
+      "durationSeconds": 70
+    },
     "history": [
       {
         "id": "kick:21338083:2026-12-17T14:07:53.000Z",
