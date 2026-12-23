@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T18:22:32.722Z",
+  "updatedAt": "2026-12-23T18:24:35.339Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-23T18:21:08.733Z",
+    "Kick": "2026-12-23T18:24:10.326Z",
     "YouTube": "2026-12-23T18:12:42.004Z"
   },
   "kickActiveStreamDate": "2026-12-23",
@@ -29,24 +29,24 @@
     "subscribers": 24,
     "views": 22455,
     "videos": 65,
-    "updatedAt": "2026-12-23T18:17:59.717Z"
+    "updatedAt": "2026-12-23T18:22:59.870Z"
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-23T18:18:17.977Z"
+    "updatedAt": "2026-12-23T18:23:18.465Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-23T18:21:08.733Z",
+    "checkedAt": "2026-12-23T18:24:10.326Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2026-12-23T17:45:11.000Z",
       "startedAt": "2026-12-23T17:45:11.000Z",
-      "lastLiveAt": "2026-12-23T18:21:08.733Z",
+      "lastLiveAt": "2026-12-23T18:24:10.326Z",
       "title": "🎄 SIMT | Vianočné linky 2026 – Sviatočná jazda mestom 🚌 | SK/CZ LIVE",
       "category": "Just Chatting",
       "viewers": 2,
       "peakViewers": 3,
-      "durationSeconds": 2157
+      "durationSeconds": 2339
     },
     "history": [
       {
