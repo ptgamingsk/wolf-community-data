@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:14:02.785Z",
+  "updatedAt": "2026-12-23T12:16:05.262Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-23T12:13:37.905Z",
+    "Kick": "2026-12-23T12:15:08.704Z",
     "YouTube": "2026-12-23T12:04:12.108Z"
   },
   "kickActiveStreamDate": null,
@@ -29,14 +29,14 @@
     "subscribers": 24,
     "views": 22386,
     "videos": 64,
-    "updatedAt": "2026-12-23T12:09:54.614Z"
+    "updatedAt": "2026-12-23T12:14:54.836Z"
   },
   "kickStats": {
     "followers": 23,
     "updatedAt": "2026-12-23T12:11:50.595Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-23T12:13:37.905Z",
+    "checkedAt": "2026-12-23T12:15:08.704Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -76,7 +76,7 @@
     ]
   },
   "video": {
-    "id": "UTquhabp6_I",
-    "title": "Keď cestujúci bojuje o poslednú šancu stihnúť autobus! 😂 | openOMSI #shorts"
+    "id": "T_AFBFKbKp8",
+    "title": "Takto vyzerajú Vianoce v Robloxe! 🎄🎁 #shorts"
   }
 }
