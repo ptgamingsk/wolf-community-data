@@ -1,16 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T18:33:25.745Z",
+  "updatedAt": "2026-12-23T18:35:27.744Z",
   "members": 9,
   "vips": 4,
-  "scheduleFresh": false,
-  "next": null,
+  "scheduleFresh": true,
+  "next": {
+    "day": 4,
+    "offset": 1,
+    "start": "17:55",
+    "title": "GTA VI – príbeh"
+  },
   "live": {
     "Kick": null,
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": null,
+    "Kick": "2026-12-23T18:33:25.745Z",
     "YouTube": "2026-12-23T18:32:42.351Z"
   },
   "kickActiveStreamDate": "2026-12-23",
@@ -28,7 +33,7 @@
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-23T18:23:18.465Z"
+    "updatedAt": "2026-12-23T18:33:27.010Z"
   },
   "kickMetrics": {
     "checkedAt": "2026-12-23T18:24:10.326Z",
@@ -79,5 +84,8 @@
       }
     ]
   },
-  "video": null
+  "video": {
+    "id": "T_AFBFKbKp8",
+    "title": "Takto vyzerajú Vianoce v Robloxe! 🎄🎁 #shorts"
+  }
 }
