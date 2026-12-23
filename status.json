@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T14:12:27.923Z",
+  "updatedAt": "2026-12-23T14:12:46.802Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 4,
@@ -75,5 +75,8 @@
       }
     ]
   },
-  "video": null
+  "video": {
+    "id": "T_AFBFKbKp8",
+    "title": "Takto vyzerajú Vianoce v Robloxe! 🎄🎁 #shorts"
+  }
 }
