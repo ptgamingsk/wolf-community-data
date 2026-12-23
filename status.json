@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T16:36:35.483Z",
+  "updatedAt": "2026-12-23T16:36:50.374Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 4,
@@ -11,11 +11,11 @@
     "title": "GTA VI – príbeh"
   },
   "live": {
-    "Kick": null,
+    "Kick": false,
     "YouTube": null
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-23T16:34:33.256Z",
+    "Kick": "2026-12-23T16:36:49.861Z",
     "YouTube": null
   },
   "kickActiveStreamDate": null,
@@ -36,7 +36,7 @@
     "updatedAt": "2026-12-23T16:27:59.147Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-23T16:30:02.088Z",
+    "checkedAt": "2026-12-23T16:36:49.861Z",
     "isLive": false,
     "active": null,
     "history": [
