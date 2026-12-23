@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T17:46:21.818Z",
+  "updatedAt": "2026-12-23T17:47:54.262Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-23T17:46:21.330Z",
+    "Kick": "2026-12-23T17:47:53.589Z",
     "YouTube": "2026-12-23T17:32:39.623Z"
   },
   "kickActiveStreamDate": "2026-12-23",
@@ -36,17 +36,17 @@
     "updatedAt": "2026-12-23T17:43:14.357Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-23T17:46:21.330Z",
+    "checkedAt": "2026-12-23T17:47:53.589Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2026-12-23T17:45:11.000Z",
       "startedAt": "2026-12-23T17:45:11.000Z",
-      "lastLiveAt": "2026-12-23T17:46:21.330Z",
+      "lastLiveAt": "2026-12-23T17:47:53.589Z",
       "title": "🎄 SIMT | Vianočné linky 2026 – Sviatočná jazda mestom 🚌 | SK/CZ LIVE",
       "category": "Fortnite",
       "viewers": 0,
       "peakViewers": 0,
-      "durationSeconds": 70
+      "durationSeconds": 162
     },
     "history": [
       {
