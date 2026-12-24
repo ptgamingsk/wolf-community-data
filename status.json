@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:58:45.940Z",
+  "updatedAt": "2026-12-24T12:59:18.755Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-24T12:58:05.188Z",
-    "YouTube": "2026-12-24T12:52:56.926Z"
+    "Kick": "2026-12-24T12:59:18.353Z",
+    "YouTube": "2026-12-24T12:59:16.798Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -30,15 +30,15 @@
   "youtubeStats": {
     "subscribers": 24,
     "views": 22724,
-    "videos": 67,
-    "updatedAt": "2026-12-24T12:54:04.566Z"
+    "videos": 69,
+    "updatedAt": "2026-12-24T12:59:16.661Z"
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-24T12:55:43.026Z"
+    "updatedAt": "2026-12-24T12:59:17.094Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-24T12:58:05.188Z",
+    "checkedAt": "2026-12-24T12:59:18.353Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -99,8 +99,5 @@
       }
     ]
   },
-  "video": {
-    "id": "T_AFBFKbKp8",
-    "title": "Takto vyzerajú Vianoce v Robloxe! 🎄🎁 #shorts"
-  }
+  "video": null
 }
