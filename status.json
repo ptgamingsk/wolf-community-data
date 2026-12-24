@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:20:43.043Z",
+  "updatedAt": "2026-12-24T13:21:01.737Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 4,
@@ -99,7 +99,16 @@
       }
     ]
   },
-  "video": null,
-  "latestVideo": null,
-  "latestShort": null
+  "video": {
+    "id": "gG8viR-WB9w",
+    "title": "🎄 Zo srdca vám prajem krásne Vianoce ❤️🐺 #Shorts"
+  },
+  "latestVideo": {
+    "id": "VgQsoGnmoO0",
+    "title": "🎄 Krásne a pokojné Vianoce 2026 | Vianočné prianie od PTGamingSK 🐺"
+  },
+  "latestShort": {
+    "id": "gG8viR-WB9w",
+    "title": "🎄 Zo srdca vám prajem krásne Vianoce ❤️🐺 #Shorts"
+  }
 }
