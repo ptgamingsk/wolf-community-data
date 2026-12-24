@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:18:28.562Z",
+  "updatedAt": "2026-12-24T13:18:47.317Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 4,
@@ -99,7 +99,10 @@
       }
     ]
   },
-  "video": null,
+  "video": {
+    "id": "gG8viR-WB9w",
+    "title": "🎄 Zo srdca vám prajem krásne Vianoce ❤️🐺 #Shorts"
+  },
   "latestVideo": null,
   "latestShort": null
 }
