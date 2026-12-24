@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:11:32.448Z",
+  "updatedAt": "2026-12-24T13:12:41.293Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-24T13:10:40.866Z",
-    "YouTube": "2026-12-24T13:09:10.058Z"
+    "Kick": "2026-12-24T13:12:40.866Z",
+    "YouTube": "2026-12-24T13:12:40.376Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -31,14 +31,14 @@
     "subscribers": 24,
     "views": 22724,
     "videos": 69,
-    "updatedAt": "2026-12-24T13:09:09.927Z"
+    "updatedAt": "2026-12-24T13:12:40.214Z"
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-24T13:09:10.242Z"
+    "updatedAt": "2026-12-24T13:12:41.095Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-24T13:10:40.866Z",
+    "checkedAt": "2026-12-24T13:12:40.866Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -99,8 +99,5 @@
       }
     ]
   },
-  "video": {
-    "id": "gG8viR-WB9w",
-    "title": "🎄 Zo srdca vám prajem krásne Vianoce ❤️🐺 #Shorts"
-  }
+  "video": null
 }
