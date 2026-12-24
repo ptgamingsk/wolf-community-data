@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:51:30.010Z",
+  "updatedAt": "2026-12-24T11:53:32.338Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -12,11 +12,11 @@
   },
   "live": {
     "Kick": true,
-    "YouTube": false
+    "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-24T11:50:00.231Z",
-    "YouTube": "2026-12-24T11:32:54.010Z"
+    "Kick": "2026-12-24T11:53:01.991Z",
+    "YouTube": "2026-12-24T11:52:54.331Z"
   },
   "kickActiveStreamDate": "2026-12-24",
   "completedStreamDates": [
@@ -37,17 +37,17 @@
     "updatedAt": "2026-12-24T11:50:32.409Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-24T11:50:00.231Z",
+    "checkedAt": "2026-12-24T11:53:01.991Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2026-12-24T11:45:20.000Z",
       "startedAt": "2026-12-24T11:45:20.000Z",
-      "lastLiveAt": "2026-12-24T11:50:00.231Z",
+      "lastLiveAt": "2026-12-24T11:53:01.991Z",
       "title": "🎄 ŠTEDRÝ DEŇ LIVE | Vianočná hudba & Relax | PTGamingSK",
       "category": "Fortnite",
-      "viewers": 3,
+      "viewers": 2,
       "peakViewers": 3,
-      "durationSeconds": 280
+      "durationSeconds": 461
     },
     "history": [
       {
