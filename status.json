@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:48:28.710Z",
+  "updatedAt": "2026-12-24T11:49:27.466Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -30,7 +30,7 @@
     "subscribers": 24,
     "views": 22724,
     "videos": 67,
-    "updatedAt": "2026-12-24T11:38:54.453Z"
+    "updatedAt": "2026-12-24T11:49:02.609Z"
   },
   "kickStats": {
     "followers": 24,
@@ -96,5 +96,8 @@
       }
     ]
   },
-  "video": null
+  "video": {
+    "id": "T_AFBFKbKp8",
+    "title": "Takto vyzerajú Vianoce v Robloxe! 🎄🎁 #shorts"
+  }
 }
