@@ -1,16 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T18:57:44.164Z",
+  "updatedAt": "2026-12-25T18:59:46.160Z",
   "members": 9,
   "vips": 4,
-  "scheduleFresh": false,
-  "next": null,
+  "scheduleFresh": true,
+  "next": {
+    "day": 6,
+    "offset": 1,
+    "start": "17:55",
+    "title": "GTA V"
+  },
   "live": {
     "Kick": false,
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-25T18:57:10.005Z",
+    "Kick": "2026-12-25T18:58:40.871Z",
     "YouTube": "2026-12-25T18:41:13.233Z"
   },
   "kickActiveStreamDate": null,
@@ -34,7 +39,7 @@
     "updatedAt": "2026-12-25T18:54:57.677Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-25T18:57:10.005Z",
+    "checkedAt": "2026-12-25T18:58:40.871Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -106,7 +111,16 @@
       }
     ]
   },
-  "video": null,
-  "latestVideo": null,
-  "latestShort": null
+  "video": {
+    "id": "gG8viR-WB9w",
+    "title": "🎄 Zo srdca vám prajem krásne Vianoce ❤️🐺 #Shorts"
+  },
+  "latestVideo": {
+    "id": "VgQsoGnmoO0",
+    "title": "🎄 Krásne a pokojné Vianoce 2026 | Vianočné prianie od PTGamingSK 🐺"
+  },
+  "latestShort": {
+    "id": "gG8viR-WB9w",
+    "title": "🎄 Zo srdca vám prajem krásne Vianoce ❤️🐺 #Shorts"
+  }
 }
