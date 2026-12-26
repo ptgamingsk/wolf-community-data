@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T16:54:45.285Z",
+  "updatedAt": "2026-12-26T16:56:47.633Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
   "next": {
-    "day": 6,
-    "offset": 0,
+    "day": 1,
+    "offset": 2,
     "start": "17:55",
-    "title": "GTA V"
+    "title": "GTA VI – príbeh"
   },
   "live": {
     "Kick": false,
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-26T16:53:46.376Z",
+    "Kick": "2026-12-26T16:55:17.212Z",
     "YouTube": "2026-12-26T16:41:09.809Z"
   },
   "kickActiveStreamDate": null,
@@ -32,14 +32,14 @@
     "subscribers": 24,
     "views": 23051,
     "videos": 72,
-    "updatedAt": "2026-12-26T16:51:11.059Z"
+    "updatedAt": "2026-12-26T16:56:11.467Z"
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-26T16:51:17.278Z"
+    "updatedAt": "2026-12-26T16:56:18.050Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-26T16:53:46.376Z",
+    "checkedAt": "2026-12-26T16:55:17.212Z",
     "isLive": false,
     "active": null,
     "history": [
