@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:22:31.434Z",
+  "updatedAt": "2026-12-26T13:24:33.543Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-26T13:21:21.377Z",
+    "Kick": "2026-12-26T13:24:23.052Z",
     "YouTube": "2026-12-26T13:21:28.394Z"
   },
   "kickActiveStreamDate": null,
@@ -39,7 +39,7 @@
     "updatedAt": "2026-12-26T13:22:21.565Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-26T13:21:21.377Z",
+    "checkedAt": "2026-12-26T13:24:23.052Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -112,15 +112,15 @@
     ]
   },
   "video": {
-    "id": "9bKFXujwYbU",
-    "title": "😱 ROBLOX DOORS | Ani úkryt ťa nezachráni! #shorts"
+    "id": "fEDRTSRdCRE",
+    "title": "🐺 Vitaj vo svete PTGamingSK | WOLF 2027 – Oficiálny trailer"
   },
   "latestVideo": {
-    "id": "dwNYvPLRne0",
-    "title": "🚪 ROBLOX DOORS #01 | Tajomný hotel | PTGamingSK 🐺 WOLF EDITION"
+    "id": "fEDRTSRdCRE",
+    "title": "🐺 Vitaj vo svete PTGamingSK | WOLF 2027 – Oficiálny trailer"
   },
   "latestShort": {
     "id": "9bKFXujwYbU",
-    "title": "ROBLOX DOORS | Keď sa úkryt zmení na pascu 😱 #Shorts"
+    "title": "😱 ROBLOX DOORS | Ani úkryt ťa nezachráni! #shorts"
   }
 }
