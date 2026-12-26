@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:22:25.312Z",
+  "updatedAt": "2026-12-26T11:24:27.335Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-26T11:21:51.400Z",
+    "Kick": "2026-12-26T11:23:22.239Z",
     "YouTube": "2026-12-26T11:21:26.482Z"
   },
   "kickActiveStreamDate": null,
@@ -39,7 +39,7 @@
     "updatedAt": "2026-12-26T11:22:05.569Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-26T11:21:51.400Z",
+    "checkedAt": "2026-12-26T11:23:22.239Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -112,15 +112,15 @@
     ]
   },
   "video": {
-    "id": "dwNYvPLRne0",
-    "title": "ROBLOX DOORS: Koľko dverí prežijem bez smrti? 😱 | SK/CZ"
+    "id": "9bKFXujwYbU",
+    "title": "ROBLOX DOORS | Keď sa úkryt zmení na pascu 😱 #Shorts"
   },
   "latestVideo": {
     "id": "dwNYvPLRne0",
-    "title": "ROBLOX DOORS: Koľko dverí prežijem bez smrti? 😱 | SK/CZ"
+    "title": "🚪 ROBLOX DOORS #01 | Tajomný hotel | PTGamingSK 🐺 WOLF EDITION"
   },
   "latestShort": {
-    "id": "gG8viR-WB9w",
-    "title": "🎄 Zo srdca vám prajem krásne Vianoce ❤️🐺 #Shorts"
+    "id": "9bKFXujwYbU",
+    "title": "ROBLOX DOORS | Keď sa úkryt zmení na pascu 😱 #Shorts"
   }
 }
