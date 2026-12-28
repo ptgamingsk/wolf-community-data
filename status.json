@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:03:35.830Z",
+  "updatedAt": "2026-12-28T09:05:38.104Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": false,
@@ -10,7 +10,7 @@
     "YouTube": null
   },
   "liveCheckedAt": {
-    "Kick": null,
+    "Kick": "2026-12-28T09:03:35.830Z",
     "YouTube": null
   },
   "kickActiveStreamDate": null,
@@ -31,7 +31,7 @@
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-28T07:22:21.877Z"
+    "updatedAt": "2026-12-28T09:05:01.340Z"
   },
   "kickMetrics": {
     "checkedAt": "2026-12-28T07:25:58.370Z",
@@ -106,7 +106,16 @@
       }
     ]
   },
-  "video": null,
-  "latestVideo": null,
-  "latestShort": null
+  "video": {
+    "id": "fEDRTSRdCRE",
+    "title": "🐺 Vitaj vo svete PTGamingSK | WOLF 2027 – Oficiálny trailer"
+  },
+  "latestVideo": {
+    "id": "fEDRTSRdCRE",
+    "title": "🐺 Vitaj vo svete PTGamingSK | WOLF 2027 – Oficiálny trailer"
+  },
+  "latestShort": {
+    "id": "9bKFXujwYbU",
+    "title": "😱 ROBLOX DOORS | Ani úkryt ťa nezachráni! #shorts"
+  }
 }
