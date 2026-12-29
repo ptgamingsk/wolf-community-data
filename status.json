@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:43:25.656Z",
+  "updatedAt": "2026-12-29T17:45:27.953Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": null
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-29T17:42:30.833Z",
+    "Kick": "2026-12-29T17:44:01.757Z",
     "YouTube": null
   },
   "kickActiveStreamDate": null,
@@ -39,7 +39,7 @@
     "updatedAt": "2026-12-29T17:41:04.644Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-29T17:42:30.833Z",
+    "checkedAt": "2026-12-29T17:44:01.757Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -111,7 +111,16 @@
       }
     ]
   },
-  "video": null,
-  "latestVideo": null,
-  "latestShort": null
+  "video": {
+    "id": "-rfxyrwsaAc",
+    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
+  },
+  "latestVideo": {
+    "id": "-rfxyrwsaAc",
+    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
+  },
+  "latestShort": {
+    "id": "9bKFXujwYbU",
+    "title": "😱 ROBLOX DOORS | Ani úkryt ťa nezachráni! #shorts"
+  }
 }
