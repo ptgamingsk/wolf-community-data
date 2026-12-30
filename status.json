@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T19:51:41.467Z",
+  "updatedAt": "2026-12-30T19:52:00.623Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 4,
@@ -111,7 +111,16 @@
       }
     ]
   },
-  "video": null,
-  "latestVideo": null,
-  "latestShort": null
+  "video": {
+    "id": "-rfxyrwsaAc",
+    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
+  },
+  "latestVideo": {
+    "id": "-rfxyrwsaAc",
+    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
+  },
+  "latestShort": {
+    "id": "9bKFXujwYbU",
+    "title": "😱 ROBLOX DOORS | Ani úkryt ťa nezachráni! #shorts"
+  }
 }
