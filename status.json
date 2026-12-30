@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:24:35.997Z",
+  "updatedAt": "2026-12-30T10:25:33.800Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-30T10:23:35.374Z",
-    "YouTube": "2026-12-30T10:10:50.026Z"
+    "Kick": "2026-12-30T10:25:33.424Z",
+    "YouTube": "2026-12-30T10:25:32.462Z"
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -32,14 +32,14 @@
     "subscribers": 25,
     "views": 23516,
     "videos": 72,
-    "updatedAt": "2026-12-30T10:22:31.207Z"
+    "updatedAt": "2026-12-30T10:25:32.315Z"
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-30T10:23:47.401Z"
+    "updatedAt": "2026-12-30T10:25:33.311Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-30T10:23:35.374Z",
+    "checkedAt": "2026-12-30T10:25:33.424Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -111,16 +111,7 @@
       }
     ]
   },
-  "video": {
-    "id": "-rfxyrwsaAc",
-    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
-  },
-  "latestVideo": {
-    "id": "-rfxyrwsaAc",
-    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
-  },
-  "latestShort": {
-    "id": "9bKFXujwYbU",
-    "title": "😱 ROBLOX DOORS | Ani úkryt ťa nezachráni! #shorts"
-  }
+  "video": null,
+  "latestVideo": null,
+  "latestShort": null
 }
