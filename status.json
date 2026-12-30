@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T23:22:04.039Z",
+  "updatedAt": "2026-12-30T23:24:06.088Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-30T23:21:53.872Z",
+    "Kick": "2026-12-30T23:23:24.204Z",
     "YouTube": "2026-12-30T23:11:43.191Z"
   },
   "kickActiveStreamDate": null,
@@ -36,10 +36,10 @@
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-30T23:17:07.982Z"
+    "updatedAt": "2026-12-30T23:22:09.022Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-30T23:21:53.872Z",
+    "checkedAt": "2026-12-30T23:23:24.204Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -112,12 +112,12 @@
     ]
   },
   "video": {
-    "id": "-rfxyrwsaAc",
-    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
+    "id": "hmAE7DlF-68",
+    "title": "[Undetected] Free Rob Run Hack | Rob Run Mod Menu | Best Rob Run Cheats | New Update"
   },
   "latestVideo": {
-    "id": "-rfxyrwsaAc",
-    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
+    "id": "hmAE7DlF-68",
+    "title": "[Undetected] Free Rob Run Hack | Rob Run Mod Menu | Best Rob Run Cheats | New Update"
   },
   "latestShort": {
     "id": "9bKFXujwYbU",
