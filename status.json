@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T22:34:32.045Z",
+  "updatedAt": "2026-12-31T22:36:41.374Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,8 +15,8 @@
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-31T22:33:59.020Z",
-    "YouTube": "2026-12-31T22:25:59.487Z"
+    "Kick": "2026-12-31T22:36:40.940Z",
+    "YouTube": "2026-12-31T22:36:40.337Z"
   },
   "kickActiveStreamDate": "2026-12-31",
   "completedStreamDates": [
@@ -31,25 +31,25 @@
   "youtubeStats": {
     "subscribers": 25,
     "views": 23658,
-    "videos": 71,
-    "updatedAt": "2026-12-31T22:31:16.182Z"
+    "videos": 72,
+    "updatedAt": "2026-12-31T22:36:39.967Z"
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-31T22:33:03.008Z"
+    "updatedAt": "2026-12-31T22:36:40.159Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-31T22:33:59.020Z",
+    "checkedAt": "2026-12-31T22:36:40.940Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2026-12-31T15:57:36.000Z",
       "startedAt": "2026-12-31T15:57:36.000Z",
-      "lastLiveAt": "2026-12-31T22:33:59.020Z",
+      "lastLiveAt": "2026-12-31T22:36:40.940Z",
       "title": "🎆 SILVESTROVSKÝ STREAM 2026 | Posledný stream roka s Vlčou svorkou 🐺",
       "category": "OMSI 2",
-      "viewers": 4,
+      "viewers": 3,
       "peakViewers": 6,
-      "durationSeconds": 23783
+      "durationSeconds": 23944
     },
     "history": [
       {
@@ -120,16 +120,7 @@
       }
     ]
   },
-  "video": {
-    "id": "-rfxyrwsaAc",
-    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
-  },
-  "latestVideo": {
-    "id": "-rfxyrwsaAc",
-    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
-  },
-  "latestShort": {
-    "id": "9bKFXujwYbU",
-    "title": "😱 ROBLOX DOORS | Ani úkryt ťa nezachráni! #shorts"
-  }
+  "video": null,
+  "latestVideo": null,
+  "latestShort": null
 }
