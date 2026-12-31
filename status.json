@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T23:05:30.934Z",
+  "updatedAt": "2026-12-31T23:06:56.483Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -11,14 +11,14 @@
     "title": "GTA V"
   },
   "live": {
-    "Kick": true,
+    "Kick": false,
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-31T23:05:25.142Z",
+    "Kick": "2026-12-31T23:06:55.992Z",
     "YouTube": "2026-12-31T22:56:41.576Z"
   },
-  "kickActiveStreamDate": "2026-12-31",
+  "kickActiveStreamDate": null,
   "completedStreamDates": [
     "2026-12-14",
     "2026-12-17",
@@ -26,31 +26,23 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-31"
   ],
   "youtubeStats": {
     "subscribers": 25,
     "views": 23658,
     "videos": 72,
-    "updatedAt": "2026-12-31T23:01:40.779Z"
+    "updatedAt": "2026-12-31T23:06:40.945Z"
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-31T23:01:42.691Z"
+    "updatedAt": "2026-12-31T23:06:43.190Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-31T23:05:25.142Z",
-    "isLive": true,
-    "active": {
-      "id": "kick:21338083:2026-12-31T15:57:36.000Z",
-      "startedAt": "2026-12-31T15:57:36.000Z",
-      "lastLiveAt": "2026-12-31T23:05:25.142Z",
-      "title": "🎆 SILVESTROVSKÝ STREAM 2026 | Posledný stream roka s Vlčou svorkou 🐺",
-      "category": "OMSI 2",
-      "viewers": 2,
-      "peakViewers": 6,
-      "durationSeconds": 25669
-    },
+    "checkedAt": "2026-12-31T23:06:55.992Z",
+    "isLive": false,
+    "active": null,
     "history": [
       {
         "id": "kick:21338083:2026-12-17T14:07:53.000Z",
@@ -117,6 +109,17 @@
         "peakViewers": 3,
         "durationSeconds": 294,
         "offlineObservedAt": "2026-12-25T18:45:05.045Z"
+      },
+      {
+        "id": "kick:21338083:2026-12-31T15:57:36.000Z",
+        "startedAt": "2026-12-31T15:57:36.000Z",
+        "lastLiveAt": "2026-12-31T23:05:25.142Z",
+        "title": "🎆 SILVESTROVSKÝ STREAM 2026 | Posledný stream roka s Vlčou svorkou 🐺",
+        "category": "OMSI 2",
+        "viewers": 2,
+        "peakViewers": 6,
+        "durationSeconds": 25669,
+        "offlineObservedAt": "2026-12-31T23:06:55.992Z"
       }
     ]
   },
