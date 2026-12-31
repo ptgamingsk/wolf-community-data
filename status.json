@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T17:00:33.540Z",
+  "updatedAt": "2026-12-31T17:02:35.770Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-31T16:59:49.181Z",
+    "Kick": "2026-12-31T17:01:20.074Z",
     "YouTube": "2026-12-31T16:45:53.555Z"
   },
   "kickActiveStreamDate": "2026-12-31",
@@ -32,24 +32,24 @@
     "subscribers": 25,
     "views": 23658,
     "videos": 71,
-    "updatedAt": "2026-12-31T16:56:03.955Z"
+    "updatedAt": "2026-12-31T17:01:04.155Z"
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2026-12-31T16:57:17.099Z"
+    "updatedAt": "2026-12-31T17:02:18.283Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-31T16:59:49.181Z",
+    "checkedAt": "2026-12-31T17:01:20.074Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2026-12-31T15:57:36.000Z",
       "startedAt": "2026-12-31T15:57:36.000Z",
-      "lastLiveAt": "2026-12-31T16:59:49.181Z",
+      "lastLiveAt": "2026-12-31T17:01:20.074Z",
       "title": "🎆 SILVESTROVSKÝ STREAM 2026 | Posledný stream roka s Vlčou svorkou 🐺",
       "category": "OMSI 2",
-      "viewers": 2,
+      "viewers": 3,
       "peakViewers": 5,
-      "durationSeconds": 3733
+      "durationSeconds": 3824
     },
     "history": [
       {
