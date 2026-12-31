@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:57:24.848Z",
+  "updatedAt": "2026-12-31T15:57:46.051Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 4,
@@ -11,14 +11,14 @@
     "title": "GTA VI – príbeh"
   },
   "live": {
-    "Kick": false,
+    "Kick": true,
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-31T15:56:11.798Z",
+    "Kick": "2026-12-31T15:57:42.643Z",
     "YouTube": "2026-12-31T15:45:50.873Z"
   },
-  "kickActiveStreamDate": null,
+  "kickActiveStreamDate": "2026-12-31",
   "completedStreamDates": [
     "2026-12-14",
     "2026-12-17",
@@ -39,9 +39,18 @@
     "updatedAt": "2026-12-31T15:57:07.113Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-31T15:56:11.798Z",
-    "isLive": false,
-    "active": null,
+    "checkedAt": "2026-12-31T15:57:42.643Z",
+    "isLive": true,
+    "active": {
+      "id": "kick:21338083:2026-12-31T15:57:36.000Z",
+      "startedAt": "2026-12-31T15:57:36.000Z",
+      "lastLiveAt": "2026-12-31T15:57:42.643Z",
+      "title": "🎆 SILVESTROVSKÝ STREAM 2026 | Posledný stream roka s Vlčou svorkou 🐺",
+      "category": "OMSI 2",
+      "viewers": 0,
+      "peakViewers": 0,
+      "durationSeconds": 6
+    },
     "history": [
       {
         "id": "kick:21338083:2026-12-17T14:07:53.000Z",
