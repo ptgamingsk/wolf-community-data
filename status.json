@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T22:59:24.629Z",
+  "updatedAt": "2026-12-31T23:01:26.732Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
   "next": {
     "day": 6,
-    "offset": 2,
+    "offset": 1,
     "start": "17:55",
     "title": "GTA V"
   },
@@ -15,7 +15,7 @@
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2026-12-31T22:59:22.771Z",
+    "Kick": "2026-12-31T23:00:53.574Z",
     "YouTube": "2026-12-31T22:56:41.576Z"
   },
   "kickActiveStreamDate": "2026-12-31",
@@ -39,17 +39,17 @@
     "updatedAt": "2026-12-31T22:56:42.052Z"
   },
   "kickMetrics": {
-    "checkedAt": "2026-12-31T22:59:22.771Z",
+    "checkedAt": "2026-12-31T23:00:53.574Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2026-12-31T15:57:36.000Z",
       "startedAt": "2026-12-31T15:57:36.000Z",
-      "lastLiveAt": "2026-12-31T22:59:22.771Z",
+      "lastLiveAt": "2026-12-31T23:00:53.574Z",
       "title": "🎆 SILVESTROVSKÝ STREAM 2026 | Posledný stream roka s Vlčou svorkou 🐺",
       "category": "OMSI 2",
-      "viewers": 2,
+      "viewers": 3,
       "peakViewers": 6,
-      "durationSeconds": 25306
+      "durationSeconds": 25397
     },
     "history": [
       {
