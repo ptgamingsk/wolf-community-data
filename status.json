@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T16:55:59.176Z",
+  "updatedAt": "2027-01-01T16:56:14.367Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 6,
