@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:20:27.838Z",
+  "updatedAt": "2027-01-01T15:20:42.763Z",
   "members": 9,
-  "vips": 4,
+  "vips": null,
   "scheduleFresh": true,
   "next": {
     "day": 6,
@@ -11,14 +11,14 @@
     "title": "GTA V"
   },
   "live": {
-    "Kick": false,
+    "Kick": true,
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2027-01-01T15:19:11.473Z",
+    "Kick": "2027-01-01T15:20:42.284Z",
     "YouTube": "2027-01-01T15:16:53.653Z"
   },
-  "kickActiveStreamDate": null,
+  "kickActiveStreamDate": "2027-01-01",
   "completedStreamDates": [
     "2026-12-14",
     "2026-12-17",
@@ -40,9 +40,18 @@
     "updatedAt": "2027-01-01T15:19:07.940Z"
   },
   "kickMetrics": {
-    "checkedAt": "2027-01-01T15:19:11.473Z",
-    "isLive": false,
-    "active": null,
+    "checkedAt": "2027-01-01T15:20:42.284Z",
+    "isLive": true,
+    "active": {
+      "id": "kick:21338083:2027-01-01T15:19:59.000Z",
+      "startedAt": "2027-01-01T15:19:59.000Z",
+      "lastLiveAt": "2027-01-01T15:20:42.284Z",
+      "title": "🤠 RedM | Wild Frontier RP CZ/SK – Život na Divokom západe",
+      "category": "Red Dead RP",
+      "viewers": 0,
+      "peakViewers": 0,
+      "durationSeconds": 43
+    },
     "history": [
       {
         "id": "kick:21338083:2026-12-17T14:07:53.000Z",
