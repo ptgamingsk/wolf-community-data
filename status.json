@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T05:28:08.748Z",
+  "updatedAt": "2027-01-01T05:30:10.897Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": false
   },
   "liveCheckedAt": {
-    "Kick": "2027-01-01T05:27:51.585Z",
+    "Kick": "2027-01-01T05:29:22.448Z",
     "YouTube": "2027-01-01T05:16:45.932Z"
   },
   "kickActiveStreamDate": null,
@@ -40,7 +40,7 @@
     "updatedAt": "2027-01-01T05:27:40.677Z"
   },
   "kickMetrics": {
-    "checkedAt": "2027-01-01T05:27:51.585Z",
+    "checkedAt": "2027-01-01T05:29:22.448Z",
     "isLive": false,
     "active": null,
     "history": [
