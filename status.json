@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T16:48:05.956Z",
+  "updatedAt": "2027-01-01T16:50:07.931Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -15,7 +15,7 @@
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2027-01-01T16:46:54.488Z",
+    "Kick": "2027-01-01T16:49:55.758Z",
     "YouTube": "2027-01-01T16:36:56.336Z"
   },
   "kickActiveStreamDate": "2027-01-01",
@@ -37,20 +37,20 @@
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2027-01-01T16:44:19.688Z"
+    "updatedAt": "2027-01-01T16:49:20.203Z"
   },
   "kickMetrics": {
-    "checkedAt": "2027-01-01T16:46:54.488Z",
+    "checkedAt": "2027-01-01T16:49:55.758Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2027-01-01T15:19:59.000Z",
       "startedAt": "2027-01-01T15:19:59.000Z",
-      "lastLiveAt": "2027-01-01T16:46:54.488Z",
+      "lastLiveAt": "2027-01-01T16:49:55.758Z",
       "title": "🤠 RedM | Wild Frontier RP CZ/SK – Život na Divokom západe",
       "category": "Red Dead RP",
-      "viewers": 3,
+      "viewers": 2,
       "peakViewers": 6,
-      "durationSeconds": 5215
+      "durationSeconds": 5396
     },
     "history": [
       {
