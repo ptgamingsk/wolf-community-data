@@ -1,16 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:50:03.176Z",
+  "updatedAt": "2027-01-02T14:52:16.198Z",
   "members": 9,
-  "vips": 4,
-  "scheduleFresh": false,
-  "next": null,
+  "vips": null,
+  "scheduleFresh": true,
+  "next": {
+    "day": 6,
+    "offset": 0,
+    "start": "17:55",
+    "title": "GTA V"
+  },
   "live": {
     "Kick": null,
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": null,
+    "Kick": "2027-01-02T14:50:03.176Z",
     "YouTube": "2027-01-02T14:39:14.754Z"
   },
   "kickActiveStreamDate": "2027-01-02",
