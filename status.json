@@ -1,16 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T13:23:37.115Z",
+  "updatedAt": "2027-01-02T13:25:39.314Z",
   "members": 9,
   "vips": 4,
-  "scheduleFresh": false,
-  "next": null,
+  "scheduleFresh": true,
+  "next": {
+    "day": 6,
+    "offset": 0,
+    "start": "17:55",
+    "title": "GTA V"
+  },
   "live": {
     "Kick": false,
     "YouTube": null
   },
   "liveCheckedAt": {
-    "Kick": "2027-01-02T13:23:29.515Z",
+    "Kick": "2027-01-02T13:25:00.405Z",
     "YouTube": null
   },
   "kickActiveStreamDate": null,
@@ -29,14 +34,14 @@
     "subscribers": 25,
     "views": 24138,
     "videos": 73,
-    "updatedAt": "2027-01-02T13:13:04.545Z"
+    "updatedAt": "2027-01-02T13:24:11.011Z"
   },
   "kickStats": {
     "followers": 24,
     "updatedAt": "2027-01-02T13:22:32.786Z"
   },
   "kickMetrics": {
-    "checkedAt": "2027-01-02T13:23:29.515Z",
+    "checkedAt": "2027-01-02T13:25:00.405Z",
     "isLive": false,
     "active": null,
     "history": [
