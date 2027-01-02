@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T13:56:56.280Z",
+  "updatedAt": "2027-01-02T13:58:58.418Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -12,11 +12,11 @@
   },
   "live": {
     "Kick": true,
-    "YouTube": false
+    "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2027-01-02T13:56:14.661Z",
-    "YouTube": "2027-01-02T13:37:22.217Z"
+    "Kick": "2027-01-02T13:57:47.921Z",
+    "YouTube": "2027-01-02T13:57:22.599Z"
   },
   "kickActiveStreamDate": "2027-01-02",
   "completedStreamDates": [
@@ -38,20 +38,20 @@
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2027-01-02T13:52:47.043Z"
+    "updatedAt": "2027-01-02T13:57:48.081Z"
   },
   "kickMetrics": {
-    "checkedAt": "2027-01-02T13:56:14.661Z",
+    "checkedAt": "2027-01-02T13:57:47.921Z",
     "isLive": true,
     "active": {
       "id": "kick:21338083:2027-01-02T13:55:33.000Z",
       "startedAt": "2027-01-02T13:55:33.000Z",
-      "lastLiveAt": "2027-01-02T13:56:14.661Z",
+      "lastLiveAt": "2027-01-02T13:57:47.921Z",
       "title": "🤠 RedM | Wild Frontier RP CZ/SK – Život na Divokom západe",
       "category": "Red Dead RP",
       "viewers": 0,
       "peakViewers": 0,
-      "durationSeconds": 41
+      "durationSeconds": 134
     },
     "history": [
       {
@@ -144,7 +144,16 @@
       }
     ]
   },
-  "video": null,
-  "latestVideo": null,
-  "latestShort": null
+  "video": {
+    "id": "e4KG62lT1yQ",
+    "title": "OBROVSKÝ ŠKREČOK V ROBLOXE?! 🐹😂 #shorts"
+  },
+  "latestVideo": {
+    "id": "-rfxyrwsaAc",
+    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
+  },
+  "latestShort": {
+    "id": "e4KG62lT1yQ",
+    "title": "OBROVSKÝ ŠKREČOK V ROBLOXE?! 🐹😂 #shorts"
+  }
 }
