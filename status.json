@@ -1,22 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T13:14:01.541Z",
+  "updatedAt": "2027-01-02T13:21:23.612Z",
   "members": 9,
   "vips": 4,
-  "scheduleFresh": true,
-  "next": {
-    "day": 6,
-    "offset": 0,
-    "start": "17:55",
-    "title": "GTA V"
-  },
+  "scheduleFresh": false,
+  "next": null,
   "live": {
-    "Kick": false,
-    "YouTube": false
+    "Kick": null,
+    "YouTube": null
   },
   "liveCheckedAt": {
-    "Kick": "2027-01-02T13:13:34.424Z",
-    "YouTube": "2027-01-02T12:57:11.520Z"
+    "Kick": null,
+    "YouTube": null
   },
   "kickActiveStreamDate": null,
   "completedStreamDates": [
@@ -41,7 +36,7 @@
     "updatedAt": "2027-01-02T13:12:21.638Z"
   },
   "kickMetrics": {
-    "checkedAt": "2027-01-02T13:13:34.424Z",
+    "checkedAt": "2027-01-02T13:15:05.407Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -135,16 +130,7 @@
       }
     ]
   },
-  "video": {
-    "id": "e4KG62lT1yQ",
-    "title": "OBROVSKÝ ŠKREČOK V ROBLOXE?! 🐹😂 #shorts"
-  },
-  "latestVideo": {
-    "id": "-rfxyrwsaAc",
-    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
-  },
-  "latestShort": {
-    "id": "e4KG62lT1yQ",
-    "title": "OBROVSKÝ ŠKREČOK V ROBLOXE?! 🐹😂 #shorts"
-  }
+  "video": null,
+  "latestVideo": null,
+  "latestShort": null
 }
