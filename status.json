@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:52:16.198Z",
+  "updatedAt": "2027-01-02T14:54:24.116Z",
   "members": 9,
-  "vips": null,
+  "vips": 4,
   "scheduleFresh": true,
   "next": {
     "day": 6,
@@ -15,7 +15,7 @@
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": "2027-01-02T14:50:03.176Z",
+    "Kick": null,
     "YouTube": "2027-01-02T14:39:14.754Z"
   },
   "kickActiveStreamDate": "2027-01-02",
@@ -38,7 +38,7 @@
   },
   "kickStats": {
     "followers": 24,
-    "updatedAt": "2027-01-02T14:49:15.728Z"
+    "updatedAt": "2027-01-02T14:54:16.248Z"
   },
   "kickMetrics": {
     "checkedAt": "2027-01-02T14:44:06.884Z",
@@ -145,15 +145,15 @@
     ]
   },
   "video": {
-    "id": "e4KG62lT1yQ",
-    "title": "OBROVSKÝ ŠKREČOK V ROBLOXE?! 🐹😂 #shorts"
+    "id": "i-g8zluobU0",
+    "title": "🤠 Keď sa chceš dostať z rieky, ale Divoký západ má iné plány 😂 | RedM #shorts"
   },
   "latestVideo": {
     "id": "-rfxyrwsaAc",
     "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
   },
   "latestShort": {
-    "id": "e4KG62lT1yQ",
-    "title": "OBROVSKÝ ŠKREČOK V ROBLOXE?! 🐹😂 #shorts"
+    "id": "i-g8zluobU0",
+    "title": "🤠 Keď sa chceš dostať z rieky, ale Divoký západ má iné plány 😂 | RedM #shorts"
   }
 }
