@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:54:24.116Z",
+  "updatedAt": "2027-01-02T14:56:20.928Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": true,
@@ -11,14 +11,14 @@
     "title": "GTA V"
   },
   "live": {
-    "Kick": null,
+    "Kick": false,
     "YouTube": true
   },
   "liveCheckedAt": {
-    "Kick": null,
+    "Kick": "2027-01-02T14:56:20.408Z",
     "YouTube": "2027-01-02T14:39:14.754Z"
   },
-  "kickActiveStreamDate": "2027-01-02",
+  "kickActiveStreamDate": null,
   "completedStreamDates": [
     "2026-12-14",
     "2026-12-17",
@@ -28,31 +28,23 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "youtubeStats": {
     "subscribers": 25,
     "views": 24138,
-    "videos": 73,
-    "updatedAt": "2027-01-02T14:49:42.417Z"
+    "videos": 74,
+    "updatedAt": "2027-01-02T14:54:42.592Z"
   },
   "kickStats": {
     "followers": 24,
     "updatedAt": "2027-01-02T14:54:16.248Z"
   },
   "kickMetrics": {
-    "checkedAt": "2027-01-02T14:44:06.884Z",
-    "isLive": true,
-    "active": {
-      "id": "kick:21338083:2027-01-02T13:55:33.000Z",
-      "startedAt": "2027-01-02T13:55:33.000Z",
-      "lastLiveAt": "2027-01-02T14:44:06.884Z",
-      "title": "🤠 RedM | Wild Frontier RP CZ/SK – Život na Divokom západe",
-      "category": "Red Dead RP",
-      "viewers": 3,
-      "peakViewers": 6,
-      "durationSeconds": 2913
-    },
+    "checkedAt": "2027-01-02T14:56:20.408Z",
+    "isLive": false,
+    "active": null,
     "history": [
       {
         "id": "kick:21338083:2026-12-17T14:07:53.000Z",
@@ -141,6 +133,17 @@
         "peakViewers": 6,
         "durationSeconds": 5668,
         "offlineObservedAt": "2027-01-01T16:55:58.674Z"
+      },
+      {
+        "id": "kick:21338083:2027-01-02T13:55:33.000Z",
+        "startedAt": "2027-01-02T13:55:33.000Z",
+        "lastLiveAt": "2027-01-02T14:44:06.884Z",
+        "title": "🤠 RedM | Wild Frontier RP CZ/SK – Život na Divokom západe",
+        "category": "Red Dead RP",
+        "viewers": 3,
+        "peakViewers": 6,
+        "durationSeconds": 2913,
+        "offlineObservedAt": "2027-01-02T14:56:20.408Z"
       }
     ]
   },
