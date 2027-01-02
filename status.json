@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T13:21:23.612Z",
+  "updatedAt": "2027-01-02T13:21:59.162Z",
   "members": 9,
   "vips": 4,
   "scheduleFresh": false,
   "next": null,
   "live": {
-    "Kick": null,
+    "Kick": false,
     "YouTube": null
   },
   "liveCheckedAt": {
-    "Kick": null,
+    "Kick": "2027-01-02T13:21:58.545Z",
     "YouTube": null
   },
   "kickActiveStreamDate": null,
@@ -36,7 +36,7 @@
     "updatedAt": "2027-01-02T13:12:21.638Z"
   },
   "kickMetrics": {
-    "checkedAt": "2027-01-02T13:15:05.407Z",
+    "checkedAt": "2027-01-02T13:21:58.545Z",
     "isLive": false,
     "active": null,
     "history": [
@@ -130,7 +130,16 @@
       }
     ]
   },
-  "video": null,
-  "latestVideo": null,
-  "latestShort": null
+  "video": {
+    "id": "e4KG62lT1yQ",
+    "title": "OBROVSKÝ ŠKREČOK V ROBLOXE?! 🐹😂 #shorts"
+  },
+  "latestVideo": {
+    "id": "-rfxyrwsaAc",
+    "title": "🚌 Nočná jazda s MAN Lion’s City 19C | openOMSI | WOLF SIGNATURE"
+  },
+  "latestShort": {
+    "id": "e4KG62lT1yQ",
+    "title": "OBROVSKÝ ŠKREČOK V ROBLOXE?! 🐹😂 #shorts"
+  }
 }
